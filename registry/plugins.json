@@ -202,9 +202,9 @@
         "source": "github",
         "repo": "avivsinai/jenkins-cli",
         "ref": "main",
-        "sha": "55d25c0db7d968bb7581519b70d922a870ec120a"
+        "sha": "bf0621c206ec5cabebf49a5e06b50332c608e7e6"
       },
-      "version": "55d25c0db7d9",
+      "version": "bf0621c206ec",
       "keywords": [
         "jenkins",
         "ci",
