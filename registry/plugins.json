@@ -170,9 +170,9 @@
         "source": "github",
         "repo": "avivsinai/bitbucket-cli",
         "ref": "master",
-        "sha": "89e187745ec3178746759bb3ba5d25756ec89664"
+        "sha": "b1a87cd5e2c5531a7a847e06116f090e7420951b"
       },
-      "version": "89e187745ec3",
+      "version": "b1a87cd5e2c5",
       "keywords": [
         "bitbucket",
         "git",
