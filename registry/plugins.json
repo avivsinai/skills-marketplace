@@ -261,9 +261,9 @@
         "source": "github",
         "repo": "avivsinai/yoetz",
         "ref": "main",
-        "sha": "e7e7d6d2ed1286ebd35a1fa00e4aedf2d94f604d"
+        "sha": "75f67e7a613ba5f76921d39a76c35f208ca5c48e"
       },
-      "version": "e7e7d6d2ed12",
+      "version": "75f67e7a613b",
       "keywords": [
         "llm",
         "council",
