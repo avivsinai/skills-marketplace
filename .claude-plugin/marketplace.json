@@ -14,10 +14,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "ref": "main",
-        "sha": "02ffc6ad1b4e2e9872ea2beb972693b5f80cb460"
+        "sha": "7ac89583f08f3fa561152351e9ed736818ac0969"
       },
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations (Symphony, Kanban).",
-      "version": "02ffc6ad1b4e",
+      "version": "7ac89583f08f",
       "repository": "https://github.com/avivsinai/agent-message-queue",
       "keywords": ["messaging", "agents", "maildir", "queue", "inter-agent", "coordination", "coop", "federation", "integration", "symphony", "kanban"]
     },
@@ -27,10 +27,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "ref": "main",
-        "sha": "02ffc6ad1b4e2e9872ea2beb972693b5f80cb460"
+        "sha": "7ac89583f08f3fa561152351e9ed736818ac0969"
       },
       "description": "Parallel-research-then-converge design workflow between two agents. Structured phase-by-phase guidance for collaborative spec/design work via AMQ.",
-      "version": "02ffc6ad1b4e",
+      "version": "7ac89583f08f",
       "repository": "https://github.com/avivsinai/agent-message-queue",
       "keywords": ["spec", "design", "collaborative", "agents", "parallel-research", "amq", "coordination"]
     },
@@ -41,10 +41,10 @@
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "path": "plugins/amq-board",
         "ref": "main",
-        "sha": "02ffc6ad1b4e2e9872ea2beb972693b5f80cb460"
+        "sha": "7ac89583f08f3fa561152351e9ed736818ac0969"
       },
       "description": "/board opens a side panel with the AMQ fleet board: what waits on you, counts, source status and age, refreshed every minute while open",
-      "version": "02ffc6ad1b4e",
+      "version": "7ac89583f08f",
       "repository": "https://github.com/avivsinai/agent-message-queue",
       "keywords": ["amq", "board", "agents", "coordination", "panel"]
     },
@@ -145,10 +145,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/shaon.git",
         "ref": "main",
-        "sha": "720d0db1ca36403a9f9a956aa65a3e61ec18a459"
+        "sha": "da91669578b5afe54c9574b259493362a273d16a"
       },
       "description": "Rust CLI, MCP server, and skill for personal attendance, payslips, salary, and related self-service tasks on your own Hilan account.",
-      "version": "720d0db1ca36",
+      "version": "da91669578b5",
       "repository": "https://github.com/avivsinai/shaon",
       "keywords": ["attendance", "payslip", "salary", "hilan", "hilanet", "hr", "israel"]
     },
