@@ -19,9 +19,9 @@
         "source": "github",
         "repo": "avivsinai/agent-message-queue",
         "ref": "main",
-        "sha": "85a5db0f7fbd04bc1f9f0b12d6de06e23b8b3a16"
+        "sha": "b17466d8c6ef60d670f4c6fef9115f234774c36e"
       },
-      "version": "85a5db0f7fbd",
+      "version": "b17466d8c6ef",
       "keywords": [
         "messaging",
         "agents",
@@ -52,9 +52,9 @@
         "source": "github",
         "repo": "avivsinai/agent-message-queue",
         "ref": "main",
-        "sha": "85a5db0f7fbd04bc1f9f0b12d6de06e23b8b3a16"
+        "sha": "b17466d8c6ef60d670f4c6fef9115f234774c36e"
       },
-      "version": "85a5db0f7fbd",
+      "version": "b17466d8c6ef",
       "keywords": [
         "spec",
         "design",
@@ -82,9 +82,9 @@
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "path": "plugins/amq-board",
         "ref": "main",
-        "sha": "85a5db0f7fbd04bc1f9f0b12d6de06e23b8b3a16"
+        "sha": "b17466d8c6ef60d670f4c6fef9115f234774c36e"
       },
-      "version": "85a5db0f7fbd",
+      "version": "b17466d8c6ef",
       "keywords": [
         "amq",
         "board",
