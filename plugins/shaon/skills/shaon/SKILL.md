@@ -1,6 +1,6 @@
 ---
 name: shaon
-version: 0.9.3
+version: 0.14.11
 description: Manage personal Hilan attendance, corrections, payslips, and salary data through shaon.
 ---
 
@@ -14,9 +14,9 @@ Inspect `shaon --help` or the relevant subcommand help for exact flags.
 
 - Month status, missing days, and errors: start with `shaon attendance overview`.
 - Daily or monthly attendance details: use `shaon attendance` read commands.
-- Corrections: preview the relevant `attendance report` or `attendance resolve` command first.
-- Payslips and salary: use `shaon payroll` commands.
-- Authentication or account setup: use `shaon auth` commands.
+- Corrections: preview the relevant `attendance report` or `attendance resolve` command first (pass `--project <code-or-name>` or MCP `project` when the tenant requires a project on attendance rows; use the exact project ID if names are duplicated or autocomplete is capped).
+- Payslips, the annual Form 106 tax statement, and salary: use `shaon payroll` commands.
+- Authentication or account setup: use `shaon auth` commands. If a command or MCP tool returns `two_factor_required`, instruct the user to run `shaon auth` in an interactive terminal to enter their SMS or Authenticator code (pass `--save-browser` or confirm the prompt to opt in to remembering the device).
 
 Prefer structured output when another tool will consume the result. Do not
 request credentials or a browser login for a read until the command reports
@@ -49,6 +49,10 @@ shaon attendance report day 2026-09-03 --type regular --hours 09:00-17:30 --exec
 Use `shaon attendance report range --help` before a range correction; resolve
 weekends, holidays, leave, and partial days instead of assuming identical work
 hours for every date.
+
+An empty calendar slot may display a default work type. Use the user's
+confirmed type and project for the preview. A default alone does not
+establish that attendance was saved.
 
 Range reports and auto-fill skip Friday and Saturday unless explicitly
 overridden. Auto-fill is capped at 10 days by default; use its help before

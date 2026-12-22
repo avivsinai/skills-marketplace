@@ -320,9 +320,9 @@
         "source": "github",
         "repo": "avivsinai/shaon",
         "ref": "main",
-        "sha": "e98e71cd2e9a211343c7e7d965e6eb68625cd79a"
+        "sha": "720d0db1ca36403a9f9a956aa65a3e61ec18a459"
       },
-      "version": "e98e71cd2e9a",
+      "version": "720d0db1ca36",
       "keywords": [
         "attendance",
         "payslip",
@@ -379,9 +379,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "80b4ffc1aab76cd74fa7c58b8d09933ce618ed04"
+        "sha": "d733532e97185bd8ee11fd8fac38126d136cc67b"
       },
-      "version": "80b4ffc1aab7",
+      "version": "d733532e9718",
       "keywords": [
         "snagline",
         "support",
