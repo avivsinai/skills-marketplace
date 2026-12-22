@@ -145,10 +145,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/shaon.git",
         "ref": "main",
-        "sha": "e98e71cd2e9a211343c7e7d965e6eb68625cd79a"
+        "sha": "720d0db1ca36403a9f9a956aa65a3e61ec18a459"
       },
       "description": "Rust CLI, MCP server, and skill for personal attendance, payslips, salary, and related self-service tasks on your own Hilan account.",
-      "version": "e98e71cd2e9a",
+      "version": "720d0db1ca36",
       "repository": "https://github.com/avivsinai/shaon",
       "keywords": ["attendance", "payslip", "salary", "hilan", "hilanet", "hr", "israel"]
     },
@@ -171,10 +171,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/snagline.git",
         "ref": "main",
-        "sha": "80b4ffc1aab76cd74fa7c58b8d09933ce618ed04"
+        "sha": "d733532e97185bd8ee11fd8fac38126d136cc67b"
       },
       "description": "Operate within a Snagline support fabric's trust boundary: open or inspect only the deployment-bound session case, consume inert advice through the operator-run front, keep confidential summaries out of argv and Buzz, treat advice as inert text, and verify SSP artifacts. An agent never holds the edge socket, UID, or credentials. Exact API and field bounds live in the Snagline repository.",
-      "version": "80b4ffc1aab7",
+      "version": "d733532e9718",
       "repository": "https://github.com/avivsinai/snagline",
       "keywords": ["snagline", "support", "advice", "case", "ssp", "buzz", "agent", "fabric"]
     }
