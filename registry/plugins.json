@@ -291,9 +291,9 @@
         "source": "github",
         "repo": "avivsinai/israel-services",
         "ref": "main",
-        "sha": "b4ae52c38211a2f60c57a6f702a808f75c27a618"
+        "sha": "7566abf2cb8d109c28b30378ed2a86e305d5e053"
       },
-      "version": "b4ae52c38211",
+      "version": "7566abf2cb8d",
       "keywords": [
         "israel",
         "health",
