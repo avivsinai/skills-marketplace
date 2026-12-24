@@ -140,9 +140,9 @@
         "source": "github",
         "repo": "avivsinai/sabx",
         "ref": "main",
-        "sha": "9df1e8901c90c08c5f4634fc06c4c3548e95ea2f"
+        "sha": "3a145ca28fd1b27664e38de48b214101bab28ba4"
       },
-      "version": "9df1e8901c90",
+      "version": "3a145ca28fd1",
       "keywords": [
         "sabnzbd",
         "usenet",
