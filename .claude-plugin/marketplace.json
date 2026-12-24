@@ -80,10 +80,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/bitbucket-cli.git",
         "ref": "master",
-        "sha": "e5d16c1a00bffa2df5f1fbf8fe7aab3605498c2f"
+        "sha": "0101aa3a598155b4d337ac89c59a7d22115d0a3e"
       },
       "description": "Bitbucket CLI - manage repositories, pull requests, branches, issues, webhooks, and pipelines for both Data Center and Cloud. Mirrors gh ergonomics with JSON/YAML output.",
-      "version": "e5d16c1a00bf",
+      "version": "0101aa3a5981",
       "repository": "https://github.com/avivsinai/bitbucket-cli",
       "keywords": ["bitbucket", "git", "pr", "pull-request", "ci", "pipeline", "devops", "cli", "datacenter", "cloud"]
     },
@@ -145,10 +145,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/shaon.git",
         "ref": "main",
-        "sha": "69ff60f0aed9543f8fc9b41208d55b0b2967aa43"
+        "sha": "b7377da185b143936b991e0fd464bdd0dc4ee825"
       },
       "description": "Rust CLI, MCP server, and skill for personal attendance, payslips, salary, and related self-service tasks on your own Hilan account.",
-      "version": "69ff60f0aed9",
+      "version": "b7377da185b1",
       "repository": "https://github.com/avivsinai/shaon",
       "keywords": ["attendance", "payslip", "salary", "hilan", "hilanet", "hr", "israel"]
     },
@@ -171,10 +171,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/snagline.git",
         "ref": "main",
-        "sha": "d78feb9fcdf6b086ff7412714235150ec52649b1"
+        "sha": "ab4b32f2bb7f4fe1962a07c8786a169ade05e157"
       },
       "description": "Operate within a Snagline support fabric's trust boundary: open or inspect only the deployment-bound session case, consume inert advice through the operator-run front, keep confidential summaries out of argv and Buzz, treat advice as inert text, and verify SSP artifacts. An agent never holds the edge socket, UID, or credentials. Exact API and field bounds live in the Snagline repository.",
-      "version": "d78feb9fcdf6",
+      "version": "ab4b32f2bb7f",
       "repository": "https://github.com/avivsinai/snagline",
       "keywords": ["snagline", "support", "advice", "case", "ssp", "buzz", "agent", "fabric"]
     }

@@ -170,9 +170,9 @@
         "source": "github",
         "repo": "avivsinai/bitbucket-cli",
         "ref": "master",
-        "sha": "e5d16c1a00bffa2df5f1fbf8fe7aab3605498c2f"
+        "sha": "0101aa3a598155b4d337ac89c59a7d22115d0a3e"
       },
-      "version": "e5d16c1a00bf",
+      "version": "0101aa3a5981",
       "keywords": [
         "bitbucket",
         "git",
@@ -320,9 +320,9 @@
         "source": "github",
         "repo": "avivsinai/shaon",
         "ref": "main",
-        "sha": "69ff60f0aed9543f8fc9b41208d55b0b2967aa43"
+        "sha": "b7377da185b143936b991e0fd464bdd0dc4ee825"
       },
-      "version": "69ff60f0aed9",
+      "version": "b7377da185b1",
       "keywords": [
         "attendance",
         "payslip",
@@ -379,9 +379,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "d78feb9fcdf6b086ff7412714235150ec52649b1"
+        "sha": "ab4b32f2bb7f4fe1962a07c8786a169ade05e157"
       },
-      "version": "d78feb9fcdf6",
+      "version": "ab4b32f2bb7f",
       "keywords": [
         "snagline",
         "support",
