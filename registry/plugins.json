@@ -109,9 +109,9 @@
         "source": "github",
         "repo": "avivsinai/langfuse-mcp",
         "ref": "main",
-        "sha": "8f6143f1f081886ff51615425bb2ba59d0436291"
+        "sha": "986805a1f712a42dc41ffcc09846d59134a1ad03"
       },
-      "version": "8f6143f1f081",
+      "version": "986805a1f712",
       "keywords": [
         "langfuse",
         "observability",
