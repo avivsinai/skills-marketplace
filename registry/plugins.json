@@ -140,9 +140,9 @@
         "source": "github",
         "repo": "avivsinai/sabx",
         "ref": "main",
-        "sha": "32f9069c7c791d3e98fafb9b2403221d3c2a19cb"
+        "sha": "3ece7705f4536dc2bb2d575d397465fab3d73a88"
       },
-      "version": "32f9069c7c79",
+      "version": "3ece7705f453",
       "keywords": [
         "sabnzbd",
         "usenet",
@@ -170,9 +170,9 @@
         "source": "github",
         "repo": "avivsinai/bitbucket-cli",
         "ref": "master",
-        "sha": "6c994b8a51ac7ac0e21c393b448d60bbb04c30aa"
+        "sha": "fd2f96ec90f6e91cb146256f6a8b9ce1b7420390"
       },
-      "version": "6c994b8a51ac",
+      "version": "fd2f96ec90f6",
       "keywords": [
         "bitbucket",
         "git",
@@ -379,9 +379,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "d733532e97185bd8ee11fd8fac38126d136cc67b"
+        "sha": "7e79f9b71a32325cb174faf0600c69d9be85dd10"
       },
-      "version": "d733532e9718",
+      "version": "7e79f9b71a32",
       "keywords": [
         "snagline",
         "support",
