@@ -67,10 +67,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/sabx.git",
         "ref": "main",
-        "sha": "3ece7705f4536dc2bb2d575d397465fab3d73a88"
+        "sha": "9df1e8901c90c08c5f4634fc06c4c3548e95ea2f"
       },
       "description": "SABnzbd CLI - control downloads, queues, RSS feeds, speed limits, and automation via terminal. Full API parity with SABnzbd REST API.",
-      "version": "3ece7705f453",
+      "version": "9df1e8901c90",
       "repository": "https://github.com/avivsinai/sabx",
       "keywords": ["sabnzbd", "usenet", "downloads", "nzb", "queue", "automation", "cli", "rss"]
     },
@@ -80,10 +80,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/bitbucket-cli.git",
         "ref": "master",
-        "sha": "f0611b7b88ff9a11b2323aed214fe85a4f3b79d7"
+        "sha": "6a71b41b7ad662359838e93be181b0460525927b"
       },
       "description": "Bitbucket CLI - manage repositories, pull requests, branches, issues, webhooks, and pipelines for both Data Center and Cloud. Mirrors gh ergonomics with JSON/YAML output.",
-      "version": "f0611b7b88ff",
+      "version": "6a71b41b7ad6",
       "repository": "https://github.com/avivsinai/bitbucket-cli",
       "keywords": ["bitbucket", "git", "pr", "pull-request", "ci", "pipeline", "devops", "cli", "datacenter", "cloud"]
     },
@@ -93,10 +93,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/jenkins-cli.git",
         "ref": "main",
-        "sha": "7c22cc9ff991183bed5addd0f664955e3a34bd36"
+        "sha": "f188983c66630a29331ba7cde74eb195a67d6b70"
       },
       "description": "Jenkins CLI - GitHub CLI-style interface for Jenkins controllers. Manage jobs, pipelines, runs, logs, artifacts, credentials, nodes, queues, and plugins.",
-      "version": "7c22cc9ff991",
+      "version": "f188983c6663",
       "repository": "https://github.com/avivsinai/jenkins-cli",
       "keywords": ["jenkins", "ci", "cd", "pipeline", "builds", "devops", "cli", "automation"]
     },
@@ -171,10 +171,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/snagline.git",
         "ref": "main",
-        "sha": "3aba399e0611a0d532c38048018a139050160969"
+        "sha": "d78feb9fcdf6b086ff7412714235150ec52649b1"
       },
       "description": "Operate within a Snagline support fabric's trust boundary: open or inspect only the deployment-bound session case, consume inert advice through the operator-run front, keep confidential summaries out of argv and Buzz, treat advice as inert text, and verify SSP artifacts. An agent never holds the edge socket, UID, or credentials. Exact API and field bounds live in the Snagline repository.",
-      "version": "3aba399e0611",
+      "version": "d78feb9fcdf6",
       "repository": "https://github.com/avivsinai/snagline",
       "keywords": ["snagline", "support", "advice", "case", "ssp", "buzz", "agent", "fabric"]
     }

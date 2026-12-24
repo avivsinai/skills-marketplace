@@ -49,7 +49,8 @@ not so you invoke it directly.
 **Only the session-bound adapter opens a case on an agent's behalf.**
 `snagline-case` has fixed `open`, `retry`, `get`, and `advice` modes. A private
 deployment descriptor pins its socket, case, domain, context commitment, and
-registry coordinates; none are caller-selectable.
+registry coordinates; none are caller-selectable. Exit code 3 means that the
+case is saved but not accepted: run the `retry_command` from its JSON output.
 
 Do not close that gap by pointing an agent at the edge socket. The socket's only
 local access control is filesystem permissions, so any process under the edge

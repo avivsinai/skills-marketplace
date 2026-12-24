@@ -67,7 +67,11 @@ possible one.
 
 Invoke only the externally constrained adapter operation. For `open`, send the
 confidential and public summaries as one bounded stdin JSON object; never put
-the confidential value in argv. Read modes return only safe status metadata,
+the confidential value in argv. Each operation prints one JSON line. Exit code 3
+(`case_pending` or `already_pending`) means that the edge saved the case but
+control has not accepted it: run the printed `retry_command`, because nothing
+retries it for you. `case_rejected` means that control refused it; fix the cause
+in `reason`, then `open` again. Read modes return only safe status metadata,
 not stored case summaries or advice text. Never hold the edge UID yourself or
 treat arbitrary edge invocation as safe.
 
