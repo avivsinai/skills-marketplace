@@ -140,9 +140,9 @@
         "source": "github",
         "repo": "avivsinai/sabx",
         "ref": "main",
-        "sha": "3ece7705f4536dc2bb2d575d397465fab3d73a88"
+        "sha": "9df1e8901c90c08c5f4634fc06c4c3548e95ea2f"
       },
-      "version": "3ece7705f453",
+      "version": "9df1e8901c90",
       "keywords": [
         "sabnzbd",
         "usenet",
@@ -170,9 +170,9 @@
         "source": "github",
         "repo": "avivsinai/bitbucket-cli",
         "ref": "master",
-        "sha": "f0611b7b88ff9a11b2323aed214fe85a4f3b79d7"
+        "sha": "6a71b41b7ad662359838e93be181b0460525927b"
       },
-      "version": "f0611b7b88ff",
+      "version": "6a71b41b7ad6",
       "keywords": [
         "bitbucket",
         "git",
@@ -202,9 +202,9 @@
         "source": "github",
         "repo": "avivsinai/jenkins-cli",
         "ref": "main",
-        "sha": "7c22cc9ff991183bed5addd0f664955e3a34bd36"
+        "sha": "f188983c66630a29331ba7cde74eb195a67d6b70"
       },
-      "version": "7c22cc9ff991",
+      "version": "f188983c6663",
       "keywords": [
         "jenkins",
         "ci",
@@ -379,9 +379,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "3aba399e0611a0d532c38048018a139050160969"
+        "sha": "d78feb9fcdf6b086ff7412714235150ec52649b1"
       },
-      "version": "3aba399e0611",
+      "version": "d78feb9fcdf6",
       "keywords": [
         "snagline",
         "support",
