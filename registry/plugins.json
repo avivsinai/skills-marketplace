@@ -109,9 +109,9 @@
         "source": "github",
         "repo": "avivsinai/langfuse-mcp",
         "ref": "main",
-        "sha": "3d6f62e03ff1777acb10d1639269fb28784ce3d2"
+        "sha": "651a561d743e208c1d80b875ee70ab784bcdc011"
       },
-      "version": "3d6f62e03ff1",
+      "version": "651a561d743e",
       "keywords": [
         "langfuse",
         "observability",
@@ -140,9 +140,9 @@
         "source": "github",
         "repo": "avivsinai/sabx",
         "ref": "main",
-        "sha": "911ac85c90400107318ff74da08a75bc877ddba5"
+        "sha": "bfd427263afb9c3bca07167e349b270983717c1e"
       },
-      "version": "911ac85c9040",
+      "version": "bfd427263afb",
       "keywords": [
         "sabnzbd",
         "usenet",
