@@ -140,9 +140,9 @@
         "source": "github",
         "repo": "avivsinai/sabx",
         "ref": "main",
-        "sha": "bfd427263afb9c3bca07167e349b270983717c1e"
+        "sha": "2af7697a409e81b9f343c869d6ac03518ecafa01"
       },
-      "version": "bfd427263afb",
+      "version": "2af7697a409e",
       "keywords": [
         "sabnzbd",
         "usenet",
@@ -261,9 +261,9 @@
         "source": "github",
         "repo": "avivsinai/yoetz",
         "ref": "main",
-        "sha": "a4f6461604a7ddbe1d71c00368337d261d8055de"
+        "sha": "617ea1d023b0310a8896e8c11cbabb6057038851"
       },
-      "version": "a4f6461604a7",
+      "version": "617ea1d023b0",
       "keywords": [
         "llm",
         "council",
