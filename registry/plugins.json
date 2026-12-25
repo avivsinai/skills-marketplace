@@ -170,9 +170,9 @@
         "source": "github",
         "repo": "avivsinai/bitbucket-cli",
         "ref": "master",
-        "sha": "bd540b783204fd7d0e9ffb08691c60fcf3c23017"
+        "sha": "bde10c6b9e1c8de65d3e3fffba5f8520f3709fa7"
       },
-      "version": "bd540b783204",
+      "version": "bde10c6b9e1c",
       "keywords": [
         "bitbucket",
         "git",
@@ -261,9 +261,9 @@
         "source": "github",
         "repo": "avivsinai/yoetz",
         "ref": "main",
-        "sha": "ada490493ef588cb27e0d1f35d7c0a08c08554e4"
+        "sha": "a4f6461604a7ddbe1d71c00368337d261d8055de"
       },
-      "version": "ada490493ef5",
+      "version": "a4f6461604a7",
       "keywords": [
         "llm",
         "council",
