@@ -100,16 +100,13 @@ def normalize_source(plugin):
 # (git@github.com:), which fails on a fresh machine with no GitHub SSH key, even
 # though these repos are public and clone anonymously over HTTPS. The registry
 # keeps `github` (required by sync.mode=main, which resolves the branch HEAD via
-# the GitHub API) — only the emitted CC manifest is rewritten to HTTPS. Private
-# repos stay `github` (anonymous HTTPS cannot reach them).
-CC_HTTPS_PRIVATE_REPOS = {"avivsinai/israel-services"}
-
-
+# the GitHub API) — only the emitted CC manifest is rewritten to HTTPS. Entries
+# marked `"private": true` stay `github` (anonymous HTTPS cannot reach them).
 def build_claude_source(plugin):
     source = normalize_source(plugin)
     if source.get("source") == "github":
         repo = source.get("repo")
-        if repo and repo not in CC_HTTPS_PRIVATE_REPOS:
+        if repo and not plugin.get("private"):
             https = {"source": "url", "url": f"https://github.com/{repo}.git"}
             for key in ("ref", "sha"):
                 if source.get(key):
@@ -159,6 +156,9 @@ def clone_and_bundle(plugin, dest_dir):
     """Clone a plugin's source repo at pinned ref and extract Codex bundle artifacts."""
     repo_url = plugin["repository"]
     name = plugin["name"]
+    if plugin.get("private"):
+        print(f"  SKIP: {name} is private and must not be copied into this public repo")
+        return False
     source = normalize_source(plugin)
     if source.get("source") == "git-subdir":
         print(f"  SKIP: {name} git-subdir plugins are Claude-only")
@@ -236,6 +236,11 @@ def clone_and_bundle(plugin, dest_dir):
 
 def generate_codex_manifest(registry):
     """Emit .agents/plugins/marketplace.json in Codex format + local bundles."""
+    # Fail before the rebuild below would remove the evidence.
+    for plugin in registry["plugins"]:
+        if plugin.get("private") and (PLUGINS_DIR / plugin["name"]).exists():
+            sys.exit(f"ERROR: plugins/{plugin['name']} is a bundle of a private repo; remove it")
+
     # Clean and rebuild plugins dir
     if PLUGINS_DIR.exists():
         shutil.rmtree(PLUGINS_DIR)
