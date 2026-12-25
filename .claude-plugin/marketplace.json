@@ -119,10 +119,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/yoetz.git",
         "ref": "main",
-        "sha": "c0f973d1024df2fff1d9b8e231a964fdc502754f"
+        "sha": "8faf27af78f7a077c39808a3e805e1a8d624894a"
       },
       "description": "LLM council, bundler, and multimodal gateway - multi-model consensus, code review, image/video generation, and browser fallback for coding agents.",
-      "version": "c0f973d1024d",
+      "version": "8faf27af78f7",
       "repository": "https://github.com/avivsinai/yoetz",
       "keywords": ["llm", "council", "multimodal", "code-review", "bundler", "ai", "cli", "agents"]
     },
@@ -145,10 +145,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/shaon.git",
         "ref": "main",
-        "sha": "b7377da185b143936b991e0fd464bdd0dc4ee825"
+        "sha": "6996e5d941cf3c9db792a5974e5319c91f22af57"
       },
       "description": "Rust CLI, MCP server, and skill for personal attendance, payslips, salary, and related self-service tasks on your own Hilan account.",
-      "version": "b7377da185b1",
+      "version": "6996e5d941cf",
       "repository": "https://github.com/avivsinai/shaon",
       "keywords": ["attendance", "payslip", "salary", "hilan", "hilanet", "hr", "israel"]
     },
