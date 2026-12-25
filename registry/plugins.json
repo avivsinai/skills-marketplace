@@ -261,9 +261,9 @@
         "source": "github",
         "repo": "avivsinai/yoetz",
         "ref": "main",
-        "sha": "c0f973d1024df2fff1d9b8e231a964fdc502754f"
+        "sha": "8faf27af78f7a077c39808a3e805e1a8d624894a"
       },
-      "version": "c0f973d1024d",
+      "version": "8faf27af78f7",
       "keywords": [
         "llm",
         "council",
@@ -321,9 +321,9 @@
         "source": "github",
         "repo": "avivsinai/shaon",
         "ref": "main",
-        "sha": "b7377da185b143936b991e0fd464bdd0dc4ee825"
+        "sha": "6996e5d941cf3c9db792a5974e5319c91f22af57"
       },
-      "version": "b7377da185b1",
+      "version": "6996e5d941cf",
       "keywords": [
         "attendance",
         "payslip",
