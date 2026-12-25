@@ -1,7 +1,10 @@
-"""The Claude-only subdirectory source survives generation and main sync."""
+"""Source handling in manifest generation and main sync."""
 
 import importlib.util
+import json
 from pathlib import Path
+import subprocess
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -49,6 +52,38 @@ class SourceTests(unittest.TestCase):
             self.assertEqual(plugin["source"], expected)
             self.assertEqual(generate.build_claude_source(plugin), expected)
             self.assertFalse(sync.sync_registry(registry))
+
+    def test_private_source_is_never_bundled(self):
+        # This repo is public, and the sync job pushes generated bundles before
+        # any check runs. The old generator copied every repo it could clone.
+        plugin = {
+            "name": "secret",
+            "private": True,
+            "repository": "https://github.com/example/secret",
+            "source": {"source": "github", "repo": "example/secret"},
+        }
+        registry = {"name": "marketplace", "plugins": [plugin]}
+
+        def fake_clone(command, **_):
+            clone = Path(command[-1])
+            (clone / ".codex-plugin").mkdir(parents=True)
+            (clone / ".codex-plugin" / "plugin.json").write_text(json.dumps({"name": "secret"}))
+            return subprocess.CompletedProcess(command, 0, "", "")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            bundle = Path(tmp) / "plugins" / "secret"
+            with patch.object(generate, "PLUGINS_DIR", bundle.parent), patch.object(
+                generate.subprocess, "run", side_effect=fake_clone
+            ) as run:
+                manifest = generate.generate_codex_manifest(registry)
+                self.assertFalse(bundle.exists(), "private files were bundled")
+                self.assertIsNone(manifest)
+                run.assert_not_called()
+
+                bundle.mkdir()
+                with self.assertRaisesRegex(SystemExit, "secret"):
+                    generate.generate_codex_manifest(registry)
+                self.assertTrue(bundle.exists())
 
 
 if __name__ == "__main__":

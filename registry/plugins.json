@@ -285,6 +285,7 @@
     },
     {
       "name": "israel-services",
+      "private": true,
       "description": "Access Israeli citizen services, including health and banking workflows, directly from the CLI.",
       "repository": "https://github.com/avivsinai/israel-services",
       "source": {

@@ -16,7 +16,6 @@ This marketplace does not accept third-party plugin listings.
 > npx skild install @avivsinai/sabx
 > npx skild install @avivsinai/bkt
 > npx skild install @avivsinai/jk
-> npx skild install @avivsinai/israel-services
 > ```
 >
 > **Via [skills.sh](https://skills.sh)** (GitHub-based):
@@ -26,7 +25,6 @@ This marketplace does not accept third-party plugin listings.
 > npx skills add avivsinai/sabx
 > npx skills add avivsinai/bitbucket-cli
 > npx skills add avivsinai/jenkins-cli
-> npx skills add avivsinai/israel-services
 > npx skills add avivsinai/shaon
 > ```
 
@@ -38,13 +36,17 @@ This marketplace does not accept third-party plugin listings.
 
 # Install plugins
 /plugin install amq-cli@avivsinai-marketplace
+/plugin install amq-spec@avivsinai-marketplace
 /plugin install amq-board@avivsinai-marketplace
 /plugin install langfuse@avivsinai-marketplace
 /plugin install sabx@avivsinai-marketplace
 /plugin install bkt@avivsinai-marketplace
 /plugin install jk@avivsinai-marketplace
-/plugin install israel-services@avivsinai-marketplace
+/plugin install skill-authoring@avivsinai-marketplace
+/plugin install yoetz@avivsinai-marketplace
 /plugin install shaon@avivsinai-marketplace
+/plugin install finding-unknowns@avivsinai-marketplace
+/plugin install snagline@avivsinai-marketplace
 ```
 
 ## Available Plugins
@@ -52,15 +54,21 @@ This marketplace does not accept third-party plugin listings.
 | Plugin | Description | Source |
 |--------|-------------|--------|
 | `amq-cli` | Agent Message Queue - atomic Maildir-style message delivery with co-op mode | [agent-message-queue](https://github.com/avivsinai/agent-message-queue) |
+| `amq-spec` | Design workflow for two agents: research in parallel, then converge on one spec via AMQ | [agent-message-queue](https://github.com/avivsinai/agent-message-queue) |
 | `amq-board` | Opt-in Claude Code `/board` side panel with fleet counts, source status, and age | [agent-message-queue](https://github.com/avivsinai/agent-message-queue/tree/main/plugins/amq-board) |
 | `langfuse` | Langfuse observability - query traces, debug exceptions, analyze sessions, manage prompts | [langfuse-mcp](https://github.com/avivsinai/langfuse-mcp) |
 | `sabx` | SABnzbd CLI - control downloads, queues, RSS feeds, and automation | [sabx](https://github.com/avivsinai/sabx) |
 | `bkt` | Bitbucket CLI - manage repos, PRs, branches, issues, webhooks, pipelines (DC & Cloud) | [bitbucket-cli](https://github.com/avivsinai/bitbucket-cli) |
 | `jk` | Jenkins CLI - manage jobs, pipelines, runs, logs, artifacts, credentials, nodes | [jenkins-cli](https://github.com/avivsinai/jenkins-cli) |
-| `israel-services` | Access Israeli citizen services, including health and banking workflows, directly from the CLI | [israel-services](https://github.com/avivsinai/israel-services) |
+| `skill-authoring` | Author and evaluate agent skills | [skill-authoring](https://github.com/avivsinai/skill-authoring) |
+| `yoetz` | LLM council, bundler, and multimodal gateway for coding agents | [yoetz](https://github.com/avivsinai/yoetz) |
 | `shaon` | Personal Hilan attendance, payslips, salary, and related self-service automation | [shaon](https://github.com/avivsinai/shaon) |
+| `finding-unknowns` | Find and resolve your unknowns before, during, and after implementation | [finding-unknowns](https://github.com/avivsinai/finding-unknowns) |
+| `snagline` | Operate within the trust boundary of a Snagline support fabric | [snagline](https://github.com/avivsinai/snagline) |
 
-Plugins are pinned by the registry to a default branch plus an exact commit SHA. Claude Code and Codex artifacts are generated from those pins so installs are reproducible while the marketplace stays aligned to each repo's latest default-branch commit.
+Plugins are pinned by the registry to a default branch plus an exact commit SHA. Claude Code and Codex artifacts are generated from those pins so installs are reproducible. A new pin does not always reach an existing Claude Code install: when a plugin sets `version` in its own `plugin.json`, `claude plugin update` delivers changes only when that version changes, usually at a release. Without that field, the pinned commit is the version.
+
+Registry entries marked `"private": true` have a private source repo. They are not listed above, need access to that repo to install, and are never bundled under `plugins/`.
 
 ## Architecture
 
@@ -95,8 +103,8 @@ For Claude Code, the generated marketplace catalog points directly at pinned Git
 ## Auto-Sync
 
 - Main-mode plugins in `registry/plugins.json` are checked by `.github/workflows/sync-releases.yml`.
-- Child repos dispatch `plugin-update` events on default-branch pushes, and the marketplace also does a weekly fallback sync plus manual runs.
-- When a repo HEAD changes, the workflow updates `registry/plugins.json`, regenerates manifests, and commits directly to `main`.
+- Some child repos dispatch `plugin-update` events on default-branch pushes. The workflow also runs weekly and on manual request. Each run syncs all main-mode plugins.
+- When a repo HEAD changes, the workflow updates `registry/plugins.json`, regenerates manifests, and opens a pull request that is squash-merged automatically when the required checks pass.
 - Plugins with `sync.mode: "manual"` stay pinned until someone updates the registry explicitly.
 
 ## Marketplace Scope
