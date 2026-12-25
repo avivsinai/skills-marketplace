@@ -261,9 +261,9 @@
         "source": "github",
         "repo": "avivsinai/yoetz",
         "ref": "main",
-        "sha": "8faf27af78f7a077c39808a3e805e1a8d624894a"
+        "sha": "ada490493ef588cb27e0d1f35d7c0a08c08554e4"
       },
-      "version": "8faf27af78f7",
+      "version": "ada490493ef5",
       "keywords": [
         "llm",
         "council",
@@ -321,9 +321,9 @@
         "source": "github",
         "repo": "avivsinai/shaon",
         "ref": "main",
-        "sha": "6996e5d941cf3c9db792a5974e5319c91f22af57"
+        "sha": "34da5aefddd8d53b3fe9f68bfe1d24ebf6b42631"
       },
-      "version": "6996e5d941cf",
+      "version": "34da5aefddd8",
       "keywords": [
         "attendance",
         "payslip",
@@ -380,9 +380,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "ab4b32f2bb7f4fe1962a07c8786a169ade05e157"
+        "sha": "7c08db2173be0bee21753b2bbfc4408c85de120d"
       },
-      "version": "ab4b32f2bb7f",
+      "version": "7c08db2173be",
       "keywords": [
         "snagline",
         "support",
