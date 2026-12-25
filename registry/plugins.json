@@ -170,9 +170,9 @@
         "source": "github",
         "repo": "avivsinai/bitbucket-cli",
         "ref": "master",
-        "sha": "d6d529d81641c1e133f4b16ca422c917750abd4d"
+        "sha": "bd540b783204fd7d0e9ffb08691c60fcf3c23017"
       },
-      "version": "d6d529d81641",
+      "version": "bd540b783204",
       "keywords": [
         "bitbucket",
         "git",
@@ -202,9 +202,9 @@
         "source": "github",
         "repo": "avivsinai/jenkins-cli",
         "ref": "main",
-        "sha": "82f477d0290b6bff5b6bfdf6832988e83cc1adab"
+        "sha": "c86bf0f672608c7e2daba8fe490fd9379490ca52"
       },
-      "version": "82f477d0290b",
+      "version": "c86bf0f67260",
       "keywords": [
         "jenkins",
         "ci",
