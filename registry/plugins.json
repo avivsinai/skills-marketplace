@@ -140,9 +140,9 @@
         "source": "github",
         "repo": "avivsinai/sabx",
         "ref": "main",
-        "sha": "ae818aeb5348a162490450a3506f304be6a9443b"
+        "sha": "586957b95edcdfe84c5180a864ef1ea5547c405c"
       },
-      "version": "ae818aeb5348",
+      "version": "586957b95edc",
       "keywords": [
         "sabnzbd",
         "usenet",
@@ -321,9 +321,9 @@
         "source": "github",
         "repo": "avivsinai/shaon",
         "ref": "main",
-        "sha": "4602f610c0c47a459aeaa1c48543a892efb6f4ec"
+        "sha": "d7f8c8ff97a43a2e9630312140520f3c697f2f30"
       },
-      "version": "4602f610c0c4",
+      "version": "d7f8c8ff97a4",
       "keywords": [
         "attendance",
         "payslip",
