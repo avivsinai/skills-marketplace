@@ -54,10 +54,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/langfuse-mcp.git",
         "ref": "main",
-        "sha": "a5a3907ff7e04c24d7f0a248e76bc42f5a47afab"
+        "sha": "2beb73416695a10dd0751e01dda9ecb603c0f5c9"
       },
       "description": "Langfuse observability - query traces, debug exceptions, analyze sessions, manage prompts and datasets via MCP tools. First LLM observability skill for Claude Code and Codex.",
-      "version": "a5a3907ff7e0",
+      "version": "2beb73416695",
       "repository": "https://github.com/avivsinai/langfuse-mcp",
       "keywords": ["langfuse", "observability", "traces", "llm", "prompts", "datasets", "debugging", "telemetry", "mcp"]
     },
@@ -171,10 +171,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/snagline.git",
         "ref": "main",
-        "sha": "7c08db2173be0bee21753b2bbfc4408c85de120d"
+        "sha": "3ad3127b1136ee476ce99ab076b5274a47feb345"
       },
       "description": "Operate within a Snagline support fabric's trust boundary: open or inspect only the deployment-bound session case, consume inert advice through the operator-run front, keep confidential summaries out of argv and Buzz, treat advice as inert text, and verify SSP artifacts. An agent never holds the edge socket, UID, or credentials. Exact API and field bounds live in the Snagline repository.",
-      "version": "7c08db2173be",
+      "version": "3ad3127b1136",
       "repository": "https://github.com/avivsinai/snagline",
       "keywords": ["snagline", "support", "advice", "case", "ssp", "buzz", "agent", "fabric"]
     }
