@@ -19,9 +19,9 @@
         "source": "github",
         "repo": "avivsinai/agent-message-queue",
         "ref": "main",
-        "sha": "9acb7fb3fce4c23c3463883bd9c6ae854a2ad419"
+        "sha": "aa5faf4307c304bfdaaa5fdec81c0b529ff33401"
       },
-      "version": "9acb7fb3fce4",
+      "version": "aa5faf4307c3",
       "keywords": [
         "messaging",
         "agents",
@@ -52,9 +52,9 @@
         "source": "github",
         "repo": "avivsinai/agent-message-queue",
         "ref": "main",
-        "sha": "9acb7fb3fce4c23c3463883bd9c6ae854a2ad419"
+        "sha": "aa5faf4307c304bfdaaa5fdec81c0b529ff33401"
       },
-      "version": "9acb7fb3fce4",
+      "version": "aa5faf4307c3",
       "keywords": [
         "spec",
         "design",
@@ -82,9 +82,9 @@
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "path": "plugins/amq-board",
         "ref": "main",
-        "sha": "9acb7fb3fce4c23c3463883bd9c6ae854a2ad419"
+        "sha": "aa5faf4307c304bfdaaa5fdec81c0b529ff33401"
       },
-      "version": "9acb7fb3fce4",
+      "version": "aa5faf4307c3",
       "keywords": [
         "amq",
         "board",
@@ -380,9 +380,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "4bbd1e0f821c71115c3f9e14a6c7e564af83532f"
+        "sha": "2a12d8bdc6a272f48a8942ecf5b8fa6955fbec60"
       },
-      "version": "4bbd1e0f821c",
+      "version": "2a12d8bdc6a2",
       "keywords": [
         "snagline",
         "support",
