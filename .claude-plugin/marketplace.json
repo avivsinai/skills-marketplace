@@ -67,10 +67,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/sabx.git",
         "ref": "main",
-        "sha": "ae818aeb5348a162490450a3506f304be6a9443b"
+        "sha": "586957b95edcdfe84c5180a864ef1ea5547c405c"
       },
       "description": "SABnzbd CLI - control downloads, queues, RSS feeds, speed limits, and automation via terminal. Full API parity with SABnzbd REST API.",
-      "version": "ae818aeb5348",
+      "version": "586957b95edc",
       "repository": "https://github.com/avivsinai/sabx",
       "keywords": ["sabnzbd", "usenet", "downloads", "nzb", "queue", "automation", "cli", "rss"]
     },
@@ -145,10 +145,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/shaon.git",
         "ref": "main",
-        "sha": "4602f610c0c47a459aeaa1c48543a892efb6f4ec"
+        "sha": "d7f8c8ff97a43a2e9630312140520f3c697f2f30"
       },
       "description": "Rust CLI, MCP server, and skill for personal attendance, payslips, salary, and related self-service tasks on your own Hilan account.",
-      "version": "4602f610c0c4",
+      "version": "d7f8c8ff97a4",
       "repository": "https://github.com/avivsinai/shaon",
       "keywords": ["attendance", "payslip", "salary", "hilan", "hilanet", "hr", "israel"]
     },
