@@ -109,9 +109,9 @@
         "source": "github",
         "repo": "avivsinai/langfuse-mcp",
         "ref": "main",
-        "sha": "a5a3907ff7e04c24d7f0a248e76bc42f5a47afab"
+        "sha": "2beb73416695a10dd0751e01dda9ecb603c0f5c9"
       },
-      "version": "a5a3907ff7e0",
+      "version": "2beb73416695",
       "keywords": [
         "langfuse",
         "observability",
@@ -380,9 +380,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "7c08db2173be0bee21753b2bbfc4408c85de120d"
+        "sha": "3ad3127b1136ee476ce99ab076b5274a47feb345"
       },
-      "version": "7c08db2173be",
+      "version": "3ad3127b1136",
       "keywords": [
         "snagline",
         "support",
