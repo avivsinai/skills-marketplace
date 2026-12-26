@@ -19,9 +19,9 @@
         "source": "github",
         "repo": "avivsinai/agent-message-queue",
         "ref": "main",
-        "sha": "f8c80a42afbcf08b337d74ab2cb5055b668fbe15"
+        "sha": "06f43b9eb6bd2a47f3381fb9cf7e115ce762723a"
       },
-      "version": "f8c80a42afbc",
+      "version": "06f43b9eb6bd",
       "keywords": [
         "messaging",
         "agents",
@@ -52,9 +52,9 @@
         "source": "github",
         "repo": "avivsinai/agent-message-queue",
         "ref": "main",
-        "sha": "f8c80a42afbcf08b337d74ab2cb5055b668fbe15"
+        "sha": "06f43b9eb6bd2a47f3381fb9cf7e115ce762723a"
       },
-      "version": "f8c80a42afbc",
+      "version": "06f43b9eb6bd",
       "keywords": [
         "spec",
         "design",
@@ -82,9 +82,9 @@
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "path": "plugins/amq-board",
         "ref": "main",
-        "sha": "f8c80a42afbcf08b337d74ab2cb5055b668fbe15"
+        "sha": "06f43b9eb6bd2a47f3381fb9cf7e115ce762723a"
       },
-      "version": "f8c80a42afbc",
+      "version": "06f43b9eb6bd",
       "keywords": [
         "amq",
         "board",
@@ -321,9 +321,9 @@
         "source": "github",
         "repo": "avivsinai/shaon",
         "ref": "main",
-        "sha": "c87d5977fd3f443a6f03e905e82722f183f69d54"
+        "sha": "08f23bb2bcb3a721b5f812b1b7e98f3719905c10"
       },
-      "version": "c87d5977fd3f",
+      "version": "08f23bb2bcb3",
       "keywords": [
         "attendance",
         "payslip",
