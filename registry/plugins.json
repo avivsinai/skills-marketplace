@@ -109,9 +109,9 @@
         "source": "github",
         "repo": "avivsinai/langfuse-mcp",
         "ref": "main",
-        "sha": "2beb73416695a10dd0751e01dda9ecb603c0f5c9"
+        "sha": "d2c24865649b43de1c2e6abcabee952c2217f13f"
       },
-      "version": "2beb73416695",
+      "version": "d2c24865649b",
       "keywords": [
         "langfuse",
         "observability",
@@ -170,9 +170,9 @@
         "source": "github",
         "repo": "avivsinai/bitbucket-cli",
         "ref": "master",
-        "sha": "0d4fd4887d7522e669cfd7e0e3740919e3ae3aea"
+        "sha": "7ab92a15a4133f1897e97d8f716287fe92eb5c6f"
       },
-      "version": "0d4fd4887d75",
+      "version": "7ab92a15a413",
       "keywords": [
         "bitbucket",
         "git",
