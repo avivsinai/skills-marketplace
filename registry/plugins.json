@@ -261,9 +261,9 @@
         "source": "github",
         "repo": "avivsinai/yoetz",
         "ref": "main",
-        "sha": "4aea247f126ee7d107056ce7e772b1de7ed09424"
+        "sha": "1e9e30f7021d2aac49589d9982d1be88015f3f1e"
       },
-      "version": "4aea247f126e",
+      "version": "1e9e30f7021d",
       "keywords": [
         "llm",
         "council",
@@ -380,9 +380,9 @@
         "source": "github",
         "repo": "avivsinai/snagline",
         "ref": "main",
-        "sha": "49bb6e3dec3e5164294023437fe93c2054a95a4a"
+        "sha": "6fc836a49512f6f2479a482775422f2eed22bfe0"
       },
-      "version": "49bb6e3dec3e",
+      "version": "6fc836a49512",
       "keywords": [
         "snagline",
         "support",
