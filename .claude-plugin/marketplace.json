@@ -119,10 +119,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/yoetz.git",
         "ref": "main",
-        "sha": "d5338d4fc6c2b9ae5486fd2516ee356056f2a9cc"
+        "sha": "bb4bd4a245e67b9d084f75df556ed822c2d28db6"
       },
       "description": "LLM council, bundler, and multimodal gateway - multi-model consensus, code review, image/video generation, and browser fallback for coding agents.",
-      "version": "d5338d4fc6c2",
+      "version": "bb4bd4a245e6",
       "repository": "https://github.com/avivsinai/yoetz",
       "keywords": ["llm", "council", "multimodal", "code-review", "bundler", "ai", "cli", "agents"]
     },
