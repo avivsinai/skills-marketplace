@@ -54,10 +54,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/langfuse-mcp.git",
         "ref": "main",
-        "sha": "c52ac00b7acbe318b1a1e367d25bd8057837883c"
+        "sha": "96cad845f2ebcd4b83c977d9340f247f94bf06d0"
       },
       "description": "Langfuse observability - query traces, debug exceptions, analyze sessions, manage prompts and datasets via MCP tools. First LLM observability skill for Claude Code and Codex.",
-      "version": "c52ac00b7acb",
+      "version": "96cad845f2eb",
       "repository": "https://github.com/avivsinai/langfuse-mcp",
       "keywords": ["langfuse", "observability", "traces", "llm", "prompts", "datasets", "debugging", "telemetry", "mcp"]
     },
