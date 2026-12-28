@@ -67,10 +67,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/sabx.git",
         "ref": "main",
-        "sha": "bc5e08a3ef9227c76bff9d79eef7fa1e69d45bcc"
+        "sha": "cb718c5f88f181d9ccb89104258d076a66c29bd1"
       },
       "description": "SABnzbd CLI - control downloads, queues, RSS feeds, speed limits, and automation via terminal. Full API parity with SABnzbd REST API.",
-      "version": "bc5e08a3ef92",
+      "version": "cb718c5f88f1",
       "repository": "https://github.com/avivsinai/sabx",
       "keywords": ["sabnzbd", "usenet", "downloads", "nzb", "queue", "automation", "cli", "rss"]
     },
