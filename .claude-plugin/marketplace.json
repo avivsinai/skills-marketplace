@@ -14,10 +14,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "ref": "main",
-        "sha": "965f0e19cf5b5ab2342c1216f2becbfe28f8ad65"
+        "sha": "2ee70d119dcdaf5efa7e92921813df9ff77bd8ec"
       },
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations (Symphony, Kanban).",
-      "version": "965f0e19cf5b",
+      "version": "2ee70d119dcd",
       "repository": "https://github.com/avivsinai/agent-message-queue",
       "keywords": ["messaging", "agents", "maildir", "queue", "inter-agent", "coordination", "coop", "federation", "integration", "symphony", "kanban"]
     },
@@ -27,10 +27,10 @@
         "source": "url",
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "ref": "main",
-        "sha": "965f0e19cf5b5ab2342c1216f2becbfe28f8ad65"
+        "sha": "2ee70d119dcdaf5efa7e92921813df9ff77bd8ec"
       },
       "description": "Parallel-research-then-converge design workflow between two agents. Structured phase-by-phase guidance for collaborative spec/design work via AMQ.",
-      "version": "965f0e19cf5b",
+      "version": "2ee70d119dcd",
       "repository": "https://github.com/avivsinai/agent-message-queue",
       "keywords": ["spec", "design", "collaborative", "agents", "parallel-research", "amq", "coordination"]
     },
@@ -41,10 +41,10 @@
         "url": "https://github.com/avivsinai/agent-message-queue.git",
         "path": "plugins/amq-board",
         "ref": "main",
-        "sha": "965f0e19cf5b5ab2342c1216f2becbfe28f8ad65"
+        "sha": "2ee70d119dcdaf5efa7e92921813df9ff77bd8ec"
       },
       "description": "/board opens a side panel with the AMQ fleet board: what waits on you, counts, source status and age, refreshed every minute while open",
-      "version": "965f0e19cf5b",
+      "version": "2ee70d119dcd",
       "repository": "https://github.com/avivsinai/agent-message-queue",
       "keywords": ["amq", "board", "agents", "coordination", "panel"]
     },
