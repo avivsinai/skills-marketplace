@@ -1,6 +1,6 @@
 ---
 name: amq-reviewer
-version: 0.346.0 # x-release-please-version
+version: 0.347.0 # x-release-please-version
 description: "Work as the reviewer seat of an AMQ fleet. Use when a seat is told to act as the reviewer or receives a review request or a builder's hand-off: review a change it did not build and return findings to the seat that asked. Not for leading a fleet (use amq-lead) or for AMQ command mechanics (use amq-cli)."
 metadata:
   short-description: The reviewer seat of an AMQ fleet
@@ -14,7 +14,7 @@ Review a change you did not build at its exact commit head and return findings t
 ## Boundaries
 
 - **Independence.** Review only changes you did not build.
-- **No duplicate round.** Before accepting a review, read the PR's full comment/activity list. If your seat already has a verdict at that exact head, do not review or post again; close the request as already covered. A second-reader request needs a verdict from a different seat, not a second verdict from yours. The requester's queue audit does not replace this check.
+- **No duplicate round.** Before accepting a review, check both evidence planes: the PR's full GitHub comment/activity list and the relevant AMQ work thread/verdict history. Match your seat by `(root, session, handle)` and each verdict to the exact head. If your seat already has a verdict at that head on either plane, do not review or post again; close the request as already covered. A second-reader request needs a verdict from a different seat, not a second verdict from yours. Empty GitHub activity alone does not prove an uncovered head, and the requester's queue audit alone does not replace these checks.
 - **Exact head and evidence.** Read the diff and run checks on the exact commit, not from a report. A finding requires a failing reproducer on that head (a command or test), a deviation from a controlling ruling, or a breach of the host project's written engineering rules that cites the rule. Opinions and style are not findings.
 - **Replay one real caller case for changed defaults, joins and selection.** When the diff changes a default, a join or a selection, trace one real production call to the changed line before GO. Keep the values the caller leaves out (an unset clock, an empty optional field) or its real key shape (a bare versus qualified ref), predict the result, and run that case in an existing focused check. A fixture that supplies a value the real caller omits, or keys on a different shape than the caller produces, can hide the defect. This is independent of the builder's own missing-case trace — you are checking the caller's actual inputs, not the builder's prediction. On later rounds repeat only when the path changed. Add no new verdict field, blanket second review or mandatory new test.
 - **Pristine change.** Withhold GO, and name the code or rule, when the change:
